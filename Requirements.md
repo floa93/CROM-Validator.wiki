@@ -13,51 +13,51 @@ Naturals always ON
 
 7. Roles ON AND CT:Contains Compartment ON
 8. Roles OFF AND CT:Contains Compartment OFF
-9. Dates ON 
-10. Dates OFF
-11. Compartment Types ON AND CompartmentType + children ON
-11. Compartment Types OFF AND CompartmentType + CT children OFF
+9. Compartment Types ON AND CompartmentType + children ON
+10. Compartment Types OFF AND CompartmentType + CT children OFF
+11. Dates ON 
+12. Dates OFF
 
 ## Dependent (no constraints)
 ON Compartments
 ON Relationships
 
 ## Role Constraints
-12. Role Implication ON AND Role Equivalence ON
-13. Role Implication OFF
-14. Role Prohibition ON
-15. Role Prohibition OFF
-16. Role Equivalence ON
-17. Role Equivalence OFF
-18. Group Constraints ON
-19. Group Constraints OFF
-20. Occurence Constraints ON
-21. Occurence Constraints OFF
+13. Role Implication ON AND Role Equivalence ON
+14. Role Implication OFF
+15. Role Prohibition ON
+16. Role Prohibition OFF
+17. Role Equivalence ON
+18. Role Equivalence OFF
+19. Group Constraints ON
+20. Group Constraints OFF
+21. Occurence Constraints ON
+22. Occurence Constraints OFF
 
 # Relationships
 ## Relationship Constraints
 Parthood Constraints are not available 
 
-22. Relationship Cardinality ON
-23. Relationship Cardinality OFF
-24. Intra Relationship Constraints ON
-25. Intra Relationship Constraints OFF
-26. Inter Relationship Constraints ON
-27. Inter Relationship Constraints OFF
+23. Relationship Cardinality ON
+24. Relationship Cardinality OFF
+25. Intra Relationship Constraints ON
+26. Intra Relationship Constraints OFF
+27. Inter Relationship Constraints ON
+28. Inter Relationship Constraints OFF
 
 # Compartment Types
 ## Compartment Structure
-28. Compartment Properties AND Behavior ON
-29. Compartment Properties AND Behavior OFF
-30. Compartment Inheritance ON
-31. Compartment Inheritance OFF
+29. Compartment Properties AND Behavior ON
+30. Compartment Properties AND Behavior OFF
+31. Compartment Inheritance ON
+32. Compartment Inheritance OFF
 
 ## Participants
 (7. + 8.)
 
-32. Playable by Defining Compartment ON AND Players:Compartments ON
-33. Playable by Defining Compartment OFF AND Players:Compartments OFF
+33. Playable by Defining Compartment ON AND Players:Compartments ON
+34. Playable by Defining Compartment OFF AND Players:Compartments OFF
 
 # Data Types
-34. Data Type Inheritance ON
-35. Data Type Inheritance OFF
+35. Data Type Inheritance ON
+36. Data Type Inheritance OFF
