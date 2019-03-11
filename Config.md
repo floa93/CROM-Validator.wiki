@@ -64,4 +64,9 @@ X. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 22. [X|X|X|X|X|X|X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X]
 
 ## Relationship Constraints
-22. [X|X|X|X|X|X|X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X]
+23. [X|X|X|X|X|X|X|X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X]
+24. [X|X|X|X|X|X|X|X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X]
+25. [X|X|X|X|X|X|X|X|X|X|X|X|1|X|X|X|X|X|X|X|X|X|X]
+26. [X|X|X|X|X|X|X|X|X|X|X|X|0|X|X|X|X|X|X|X|X|X|X]
+27. [X|X|X|X|X|X|X|X|X|X|X|X|X|1|X|X|X|X|X|X|X|X|X]
+28. [X|X|X|X|X|X|X|X|X|X|X|X|X|0|X|X|X|X|X|X|X|X|X]
