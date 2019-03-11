@@ -54,6 +54,7 @@ Parthood Constraints are not available
 
 ## Participants
 (7. + 8.)
+
 32. Playable by Defining Compartment ON AND Players:Compartments ON
 33. Playable by Defining Compartment OFF AND Players:Compartments OFF
 
