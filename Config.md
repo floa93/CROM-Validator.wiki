@@ -43,11 +43,8 @@ X. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 ## Playable/Players
 7. [X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|X|X|X]
 8. [X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0|X|X|X]
-
-//todo
-9. [X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
-10. [X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
-//todo
+9. //todo [X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
+10.//todo [X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 11. [X|X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|X]
 12. [X|X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 
