@@ -48,7 +48,7 @@ X. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 9. [X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 10. [X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 
-11. [X|X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
+11. [X|X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|X]
 12. [X|X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 
 ## Role Constraints
@@ -70,3 +70,12 @@ X. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 26. [X|X|X|X|X|X|X|X|X|X|X|X|0|X|X|X|X|X|X|X|X|X|X]
 27. [X|X|X|X|X|X|X|X|X|X|X|X|X|1|X|X|X|X|X|X|X|X|X]
 28. [X|X|X|X|X|X|X|X|X|X|X|X|X|0|X|X|X|X|X|X|X|X|X]
+
+# Compartment Structure
+29. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|1|1|1|X|X|X|X|X]
+30. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0|0|X|X|X|X|X]
+31. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|X|X|X|X]
+32. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0|X|X|X|X]
+
+35. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|1]
+36. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0]
