@@ -47,7 +47,7 @@ X. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 //todo
 9. [X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 10. [X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
-
+//todo
 11. [X|X|X|X|X|1|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|X]
 12. [X|X|X|X|X|0|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 
@@ -76,7 +76,7 @@ X. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 30. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0|0|X|X|X|X|X]
 31. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|X|X|X|X]
 32. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0|X|X|X|X]
-
-
+33. TODO
+34. TODO
 35. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|1]
 36. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0]
