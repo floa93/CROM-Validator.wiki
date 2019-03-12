@@ -15,7 +15,7 @@ Naturals always ON
 8. Roles OFF AND CT:Contains Compartment OFF
 9. Compartment Types ON AND CompartmentType + children ON
 10. Compartment Types OFF AND CompartmentType + CT children OFF
-11. Dates ON 
+11. Dates ON AND DataType ON
 12. Dates OFF
 
 ## Dependent (no constraints)
