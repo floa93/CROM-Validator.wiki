@@ -77,5 +77,6 @@ X. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X]
 31. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|X|X|X|X]
 32. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0|X|X|X|X]
 
+
 35. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|1|1]
 36. [X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|0]
